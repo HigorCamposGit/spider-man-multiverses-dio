@@ -1,0 +1,17 @@
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@400;600;700&display=swap');
+
+:root {
+  --primary-color: #b9001f;
+  --bg-dark: #0a0a0a;
+  --text-light: #ffffff;
+  --overlay-dark: rgba(0, 0, 0, 0.72);
+  --font-main: 'Poppins', sans-serif;
+  --transition-fast: 0.3s ease-in-out;
+  --transition-slow: 0.8s ease-in-out;
+}
+
+body {
+  font-family: var(--font-main);
+  color: var(--text-light);
+  background-color: var(--bg-dark);
+}

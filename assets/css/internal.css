@@ -1,0 +1,128 @@
+@import url('reset.css');
+@import url('global.css');
+@import url('components/_navigator.css');
+@import url('components/_pills.css');
+@import url('components/_link-button.css');
+@import url('components/_gallery.css');
+
+.s-wrapper {
+  position: relative;
+  display: flex;
+  flex-flow: row nowrap;
+  min-height: 100vh;
+  background-color: var(--bg-dark);
+}
+
+.s-wrapper video {
+  position: fixed;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  pointer-events: none;
+  z-index: 0;
+}
+
+.s-wrapper .s-left-column {
+  position: fixed;
+  left: 0;
+  top: 0;
+  width: 100px;
+  height: 100%;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding-right: 1rem;
+  z-index: 2;
+}
+
+.s-wrapper .s-main-content {
+  position: relative;
+  z-index: 1;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  width: 100%;
+  min-height: 100vh;
+  padding: 2rem 2rem 2rem 130px;
+}
+
+.s-wrapper .s-main-content__top {
+  display: flex;
+  flex-direction: column;
+  justify-content: flex-start;
+}
+
+.s-wrapper .s-main-content__bottom {
+  display: flex;
+  flex-direction: column;
+  justify-content: flex-end;
+  margin-top: 2rem;
+}
+
+.s-wrapper .s-main-content .s-logo img {
+  margin: 1.5rem 0 1.75rem;
+  max-height: 140px;
+  width: auto;
+}
+
+.s-wrapper .s-main-content__top .s-description {
+  background-color: var(--overlay-dark);
+  backdrop-filter: blur(4px);
+  max-width: min(620px, 90%);
+  padding: 1.25rem 1.5rem;
+  border-radius: 10px;
+}
+
+.s-wrapper .s-main-content__top .s-description .s-description__text p {
+  color: var(--text-light);
+  line-height: 1.7;
+}
+
+.s-wrapper .s-main-content__top .s-description .pills {
+  margin-bottom: 1.25rem;
+}
+
+.s-wrapper .s-main-content .s-links {
+  padding: 1.25rem 0;
+}
+
+.s-wrapper .s-main-content .s-links ul {
+  display: flex;
+  flex-direction: row;
+  flex-wrap: wrap;
+  gap: 1rem;
+}
+
+.s-spiderman-01-01 {
+  background-image: url('../images/spiderman-tobey/movie-01/background.png');
+  background-size: cover;
+  background-position: center;
+}
+
+.s-spiderman-01-02 {
+  background-image: url('../images/spiderman-tobey/movie-02/background.png');
+  background-size: cover;
+  background-position: center;
+}
+
+.s-spiderman-01-03 {
+  background-image: url('../images/spiderman-tobey/movie-03/background.png');
+  background-size: cover;
+  background-position: center;
+}
+
+@media (max-width: 768px) {
+  .s-wrapper .s-left-column {
+    width: 72px;
+    padding-right: 0;
+  }
+
+  .s-wrapper .s-main-content {
+    padding: 1.25rem 1.25rem 1.5rem 84px;
+  }
+
+  .s-wrapper .s-main-content__top .s-description {
+    max-width: 100%;
+  }
+}
